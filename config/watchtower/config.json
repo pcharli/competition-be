@@ -2,6 +2,9 @@
 	"auths": {
 		"git.local.skill17.com": {
 			"auth": "cm9vdDpza2lsbDE3"
+		},
+		"git.startechs.xyz": {
+			"auth": "cm9vdDpzdGFydGVjaHM="
 		}
 	}
 }

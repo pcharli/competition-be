@@ -1,0 +1,15 @@
+http:
+  routers:
+    api-comp04:
+      rule: "Host(`jspa-api.startechs.xyz`)"
+      service: api-comp04
+      entryPoints:
+        - websecure
+      tls: {}
+
+  services:
+    api-comp04:
+      loadBalancer:
+        servers:
+          - url: "http://172.17.0.1:2004"
+        passHostHeader: true

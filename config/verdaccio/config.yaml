@@ -1,0 +1,28 @@
+# path to storage where packages are kept
+storage: /verdaccio/storage
+
+
+# list of other npm registries to proxy (uplinks)
+uplinks:
+  npmjs:
+    url: https://registry.npmjs.org/
+
+# define access control for packages
+packages:
+  '@*/*':
+    access: $all
+    publish: $authenticated
+    proxy: npmjs
+
+  '**':
+    access: $all
+    publish: $authenticated
+    proxy: npmjs
+
+# user interface settings
+web:
+  title: "Startechs 2025 NPM Registry"
+
+# server settings
+server:
+  listen: 0.0.0.0:4873

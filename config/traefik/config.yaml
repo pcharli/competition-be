@@ -4,3 +4,11 @@ tls:
       defaultCertificate:
         certFile: /etc/certs/fullchain.pem
         keyFile: /etc/certs/privkey.pem
+
+providers:
+  file:
+    filename: "/etc/traefik/dynamic"
+    watch: true  # pour que Traefik recharge automatiquement si le fichier change
+
+
+

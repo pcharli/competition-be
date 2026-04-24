@@ -1,0 +1,15 @@
+http:
+  routers:
+    api-comp07:
+      rule: "Host(`bsmy-api.startechs.xyz`)"
+      service: api-comp07
+      entryPoints:
+        - websecure
+      tls: {}
+
+  services:
+    api-comp07:
+      loadBalancer:
+        servers:
+          - url: "http://172.17.0.1:2007"
+        passHostHeader: true

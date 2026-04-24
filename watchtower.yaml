@@ -20,11 +20,17 @@ services:
     environment:
       - DOCKER_TLS_VERIFY=0
       - SSL_CERT_FILE=/etc/ssl/cert.pem
+      - WATCHTOWER_DEBUG=true
+      - WATCHTOWER_NO_PULL=false
+      - WATCHTOWER_CLEANUP=true
+      - WATCHTOWER_INCLUDE_RESTARTING=true
+      - WATCHTOWER_MONITOR_ONLY=false
+      - WATCHTOWER_LABEL_ENABLE=true
     volumes:
       - /var/run/docker.sock:/var/run/docker.sock
       - ./config/watchtower/config.json:/config.json
       - ./config/traefik/certs/ca-cert.crt:/etc/ssl/cert.pem
-    command: --interval 10 --cleanup --include-stopped --revive-stopped --label-enable
+    command: --interval 10 --include-stopped --revive-stopped --label-enable
     labels:
       - "traefik.enable=true"
       - "traefik.http.routers.watchtower.rule=HostRegexp(`{_:watchtower\\..*}`)"

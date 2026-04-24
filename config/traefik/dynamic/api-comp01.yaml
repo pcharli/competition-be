@@ -1,0 +1,15 @@
+http:
+  routers:
+    api-comp01:
+      rule: "Host(`esro-api.startechs.xyz`)"
+      service: api-comp01
+      entryPoints:
+        - websecure
+      tls: {}
+
+  services:
+    api-comp01:
+      loadBalancer:
+        servers:
+          - url: "http://172.17.0.1:2001"
+        passHostHeader: true

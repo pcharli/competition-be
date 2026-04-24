@@ -1,0 +1,15 @@
+http:
+  routers:
+    api-comp06:
+      rule: "Host(`xeib-api.startechs.xyz`)"
+      service: api-comp06
+      entryPoints:
+        - websecure
+      tls: {}
+
+  services:
+    api-comp06:
+      loadBalancer:
+        servers:
+          - url: "http://172.17.0.1:2006"
+        passHostHeader: true

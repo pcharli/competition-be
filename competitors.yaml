@@ -1,55 +1,549 @@
 services:
-  comp01_module_a:
-    image: git.local.skill17.com/comp01/module_a:latest
-    container_name: comp01_module_a
+  comp01_module-a:
+    image: git.startechs.xyz/comp01/module-a:latest
+    container_name: comp01_module-a
     restart: always
     networks:
       - gitea
     labels:
       - "traefik.enable=true"
-      - "traefik.http.routers.comp01_module_a.rule=Host(`qwer-module_a.local.skill17.com`)"
-      - "traefik.http.routers.comp01_module_a.entrypoints=websecure"
-      - "traefik.http.routers.comp01_module_a.tls=true"
-      - "traefik.http.services.comp01_module_a.loadbalancer.server.port=80"
+      - "traefik.http.routers.comp01_module-a.rule=Host(`esro-module-a.startechs.xyz`)"
+      - "traefik.http.routers.comp01_module-a.entrypoints=websecure"
+      - "traefik.http.routers.comp01_module-a.tls=true"
+      - "traefik.http.services.comp01_module-a.loadbalancer.server.port=80"
       - "com.centurylinklabs.watchtower.enable=true"
-  comp01_module_b:
-    image: git.local.skill17.com/comp01/module_b:latest
-    container_name: comp01_module_b
+  comp01_module-b:
+    image: git.startechs.xyz/comp01/module-b:latest
+    container_name: comp01_module-b
     restart: always
     networks:
       - gitea
     labels:
       - "traefik.enable=true"
-      - "traefik.http.routers.comp01_module_b.rule=Host(`qwer-module_b.local.skill17.com`)"
-      - "traefik.http.routers.comp01_module_b.entrypoints=websecure"
-      - "traefik.http.routers.comp01_module_b.tls=true"
-      - "traefik.http.services.comp01_module_b.loadbalancer.server.port=80"
+      - "traefik.http.routers.comp01_module-b.rule=Host(`esro-module-b.startechs.xyz`)"
+      - "traefik.http.routers.comp01_module-b.entrypoints=websecure"
+      - "traefik.http.routers.comp01_module-b.tls=true"
+      - "traefik.http.services.comp01_module-b.loadbalancer.server.port=80"
       - "com.centurylinklabs.watchtower.enable=true"
-  comp02_module_a:
-    image: git.local.skill17.com/comp02/module_a:latest
-    container_name: comp02_module_a
+  comp01_module-c:
+    image: git.startechs.xyz/comp01/module-c:latest
+    container_name: comp01_module-c
     restart: always
     networks:
       - gitea
     labels:
       - "traefik.enable=true"
-      - "traefik.http.routers.comp02_module_a.rule=Host(`asdf-module_a.local.skill17.com`)"
-      - "traefik.http.routers.comp02_module_a.entrypoints=websecure"
-      - "traefik.http.routers.comp02_module_a.tls=true"
-      - "traefik.http.services.comp02_module_a.loadbalancer.server.port=80"
+      - "traefik.http.routers.comp01_module-c.rule=Host(`esro-module-c.startechs.xyz`)"
+      - "traefik.http.routers.comp01_module-c.entrypoints=websecure"
+      - "traefik.http.routers.comp01_module-c.tls=true"
+      - "traefik.http.services.comp01_module-c.loadbalancer.server.port=80"
       - "com.centurylinklabs.watchtower.enable=true"
-  comp02_module_b:
-    image: git.local.skill17.com/comp02/module_b:latest
-    container_name: comp02_module_b
+  comp01_module-d:
+    image: git.startechs.xyz/comp01/module-d:latest
+    container_name: comp01_module-d
     restart: always
     networks:
       - gitea
     labels:
       - "traefik.enable=true"
-      - "traefik.http.routers.comp02_module_b.rule=Host(`asdf-module_b.local.skill17.com`)"
-      - "traefik.http.routers.comp02_module_b.entrypoints=websecure"
-      - "traefik.http.routers.comp02_module_b.tls=true"
-      - "traefik.http.services.comp02_module_b.loadbalancer.server.port=80"
+      - "traefik.http.routers.comp01_module-d.rule=Host(`esro-module-d.startechs.xyz`)"
+      - "traefik.http.routers.comp01_module-d.entrypoints=websecure"
+      - "traefik.http.routers.comp01_module-d.tls=true"
+      - "traefik.http.services.comp01_module-d.loadbalancer.server.port=80"
+      - "com.centurylinklabs.watchtower.enable=true"
+  comp01_module-e:
+    image: git.startechs.xyz/comp01/module-e:latest
+    container_name: comp01_module-e
+    restart: always
+    networks:
+      - gitea
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.comp01_module-e.rule=Host(`esro-module-e.startechs.xyz`)"
+      - "traefik.http.routers.comp01_module-e.entrypoints=websecure"
+      - "traefik.http.routers.comp01_module-e.tls=true"
+      - "traefik.http.services.comp01_module-e.loadbalancer.server.port=80"
+      - "com.centurylinklabs.watchtower.enable=true"
+  comp01_module-f:
+    image: git.startechs.xyz/comp01/module-f:latest
+    container_name: comp01_module-f
+    restart: always
+    networks:
+      - gitea
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.comp01_module-f.rule=Host(`esro-module-f.startechs.xyz`)"
+      - "traefik.http.routers.comp01_module-f.entrypoints=websecure"
+      - "traefik.http.routers.comp01_module-f.tls=true"
+      - "traefik.http.services.comp01_module-f.loadbalancer.server.port=80"
+      - "com.centurylinklabs.watchtower.enable=true"
+  comp02_module-a:
+    image: git.startechs.xyz/comp02/module-a:latest
+    container_name: comp02_module-a
+    restart: always
+    networks:
+      - gitea
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.comp02_module-a.rule=Host(`cbny-module-a.startechs.xyz`)"
+      - "traefik.http.routers.comp02_module-a.entrypoints=websecure"
+      - "traefik.http.routers.comp02_module-a.tls=true"
+      - "traefik.http.services.comp02_module-a.loadbalancer.server.port=80"
+      - "com.centurylinklabs.watchtower.enable=true"
+  comp02_module-b:
+    image: git.startechs.xyz/comp02/module-b:latest
+    container_name: comp02_module-b
+    restart: always
+    networks:
+      - gitea
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.comp02_module-b.rule=Host(`cbny-module-b.startechs.xyz`)"
+      - "traefik.http.routers.comp02_module-b.entrypoints=websecure"
+      - "traefik.http.routers.comp02_module-b.tls=true"
+      - "traefik.http.services.comp02_module-b.loadbalancer.server.port=80"
+      - "com.centurylinklabs.watchtower.enable=true"
+  comp02_module-c:
+    image: git.startechs.xyz/comp02/module-c:latest
+    container_name: comp02_module-c
+    restart: always
+    networks:
+      - gitea
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.comp02_module-c.rule=Host(`cbny-module-c.startechs.xyz`)"
+      - "traefik.http.routers.comp02_module-c.entrypoints=websecure"
+      - "traefik.http.routers.comp02_module-c.tls=true"
+      - "traefik.http.services.comp02_module-c.loadbalancer.server.port=80"
+      - "com.centurylinklabs.watchtower.enable=true"
+  comp02_module-d:
+    image: git.startechs.xyz/comp02/module-d:latest
+    container_name: comp02_module-d
+    restart: always
+    networks:
+      - gitea
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.comp02_module-d.rule=Host(`cbny-module-d.startechs.xyz`)"
+      - "traefik.http.routers.comp02_module-d.entrypoints=websecure"
+      - "traefik.http.routers.comp02_module-d.tls=true"
+      - "traefik.http.services.comp02_module-d.loadbalancer.server.port=80"
+      - "com.centurylinklabs.watchtower.enable=true"
+  comp02_module-e:
+    image: git.startechs.xyz/comp02/module-e:latest
+    container_name: comp02_module-e
+    restart: always
+    networks:
+      - gitea
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.comp02_module-e.rule=Host(`cbny-module-e.startechs.xyz`)"
+      - "traefik.http.routers.comp02_module-e.entrypoints=websecure"
+      - "traefik.http.routers.comp02_module-e.tls=true"
+      - "traefik.http.services.comp02_module-e.loadbalancer.server.port=80"
+      - "com.centurylinklabs.watchtower.enable=true"
+  comp02_module-f:
+    image: git.startechs.xyz/comp02/module-f:latest
+    container_name: comp02_module-f
+    restart: always
+    networks:
+      - gitea
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.comp02_module-f.rule=Host(`cbny-module-f.startechs.xyz`)"
+      - "traefik.http.routers.comp02_module-f.entrypoints=websecure"
+      - "traefik.http.routers.comp02_module-f.tls=true"
+      - "traefik.http.services.comp02_module-f.loadbalancer.server.port=80"
+      - "com.centurylinklabs.watchtower.enable=true"
+  comp03_module-a:
+    image: git.startechs.xyz/comp03/module-a:latest
+    container_name: comp03_module-a
+    restart: always
+    networks:
+      - gitea
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.comp03_module-a.rule=Host(`maof-module-a.startechs.xyz`)"
+      - "traefik.http.routers.comp03_module-a.entrypoints=websecure"
+      - "traefik.http.routers.comp03_module-a.tls=true"
+      - "traefik.http.services.comp03_module-a.loadbalancer.server.port=80"
+      - "com.centurylinklabs.watchtower.enable=true"
+  comp03_module-b:
+    image: git.startechs.xyz/comp03/module-b:latest
+    container_name: comp03_module-b
+    restart: always
+    networks:
+      - gitea
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.comp03_module-b.rule=Host(`maof-module-b.startechs.xyz`)"
+      - "traefik.http.routers.comp03_module-b.entrypoints=websecure"
+      - "traefik.http.routers.comp03_module-b.tls=true"
+      - "traefik.http.services.comp03_module-b.loadbalancer.server.port=80"
+      - "com.centurylinklabs.watchtower.enable=true"
+  comp03_module-c:
+    image: git.startechs.xyz/comp03/module-c:latest
+    container_name: comp03_module-c
+    restart: always
+    networks:
+      - gitea
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.comp03_module-c.rule=Host(`maof-module-c.startechs.xyz`)"
+      - "traefik.http.routers.comp03_module-c.entrypoints=websecure"
+      - "traefik.http.routers.comp03_module-c.tls=true"
+      - "traefik.http.services.comp03_module-c.loadbalancer.server.port=80"
+      - "com.centurylinklabs.watchtower.enable=true"
+  comp03_module-d:
+    image: git.startechs.xyz/comp03/module-d:latest
+    container_name: comp03_module-d
+    restart: always
+    networks:
+      - gitea
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.comp03_module-d.rule=Host(`maof-module-d.startechs.xyz`)"
+      - "traefik.http.routers.comp03_module-d.entrypoints=websecure"
+      - "traefik.http.routers.comp03_module-d.tls=true"
+      - "traefik.http.services.comp03_module-d.loadbalancer.server.port=80"
+      - "com.centurylinklabs.watchtower.enable=true"
+  comp03_module-e:
+    image: git.startechs.xyz/comp03/module-e:latest
+    container_name: comp03_module-e
+    restart: always
+    networks:
+      - gitea
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.comp03_module-e.rule=Host(`maof-module-e.startechs.xyz`)"
+      - "traefik.http.routers.comp03_module-e.entrypoints=websecure"
+      - "traefik.http.routers.comp03_module-e.tls=true"
+      - "traefik.http.services.comp03_module-e.loadbalancer.server.port=80"
+      - "com.centurylinklabs.watchtower.enable=true"
+  comp03_module-f:
+    image: git.startechs.xyz/comp03/module-f:latest
+    container_name: comp03_module-f
+    restart: always
+    networks:
+      - gitea
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.comp03_module-f.rule=Host(`maof-module-f.startechs.xyz`)"
+      - "traefik.http.routers.comp03_module-f.entrypoints=websecure"
+      - "traefik.http.routers.comp03_module-f.tls=true"
+      - "traefik.http.services.comp03_module-f.loadbalancer.server.port=80"
+      - "com.centurylinklabs.watchtower.enable=true"
+  comp04_module-a:
+    image: git.startechs.xyz/comp04/module-a:latest
+    container_name: comp04_module-a
+    restart: always
+    networks:
+      - gitea
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.comp04_module-a.rule=Host(`jspa-module-a.startechs.xyz`)"
+      - "traefik.http.routers.comp04_module-a.entrypoints=websecure"
+      - "traefik.http.routers.comp04_module-a.tls=true"
+      - "traefik.http.services.comp04_module-a.loadbalancer.server.port=80"
+      - "com.centurylinklabs.watchtower.enable=true"
+  comp04_module-b:
+    image: git.startechs.xyz/comp04/module-b:latest
+    container_name: comp04_module-b
+    restart: always
+    networks:
+      - gitea
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.comp04_module-b.rule=Host(`jspa-module-b.startechs.xyz`)"
+      - "traefik.http.routers.comp04_module-b.entrypoints=websecure"
+      - "traefik.http.routers.comp04_module-b.tls=true"
+      - "traefik.http.services.comp04_module-b.loadbalancer.server.port=80"
+      - "com.centurylinklabs.watchtower.enable=true"
+  comp04_module-c:
+    image: git.startechs.xyz/comp04/module-c:latest
+    container_name: comp04_module-c
+    restart: always
+    networks:
+      - gitea
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.comp04_module-c.rule=Host(`jspa-module-c.startechs.xyz`)"
+      - "traefik.http.routers.comp04_module-c.entrypoints=websecure"
+      - "traefik.http.routers.comp04_module-c.tls=true"
+      - "traefik.http.services.comp04_module-c.loadbalancer.server.port=80"
+      - "com.centurylinklabs.watchtower.enable=true"
+  comp04_module-d:
+    image: git.startechs.xyz/comp04/module-d:latest
+    container_name: comp04_module-d
+    restart: always
+    networks:
+      - gitea
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.comp04_module-d.rule=Host(`jspa-module-d.startechs.xyz`)"
+      - "traefik.http.routers.comp04_module-d.entrypoints=websecure"
+      - "traefik.http.routers.comp04_module-d.tls=true"
+      - "traefik.http.services.comp04_module-d.loadbalancer.server.port=80"
+      - "com.centurylinklabs.watchtower.enable=true"
+  comp04_module-e:
+    image: git.startechs.xyz/comp04/module-e:latest
+    container_name: comp04_module-e
+    restart: always
+    networks:
+      - gitea
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.comp04_module-e.rule=Host(`jspa-module-e.startechs.xyz`)"
+      - "traefik.http.routers.comp04_module-e.entrypoints=websecure"
+      - "traefik.http.routers.comp04_module-e.tls=true"
+      - "traefik.http.services.comp04_module-e.loadbalancer.server.port=80"
+      - "com.centurylinklabs.watchtower.enable=true"
+  comp04_module-f:
+    image: git.startechs.xyz/comp04/module-f:latest
+    container_name: comp04_module-f
+    restart: always
+    networks:
+      - gitea
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.comp04_module-f.rule=Host(`jspa-module-f.startechs.xyz`)"
+      - "traefik.http.routers.comp04_module-f.entrypoints=websecure"
+      - "traefik.http.routers.comp04_module-f.tls=true"
+      - "traefik.http.services.comp04_module-f.loadbalancer.server.port=80"
+      - "com.centurylinklabs.watchtower.enable=true"
+  comp05_module-a:
+    image: git.startechs.xyz/comp05/module-a:latest
+    container_name: comp05_module-a
+    restart: always
+    networks:
+      - gitea
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.comp05_module-a.rule=Host(`nmap-module-a.startechs.xyz`)"
+      - "traefik.http.routers.comp05_module-a.entrypoints=websecure"
+      - "traefik.http.routers.comp05_module-a.tls=true"
+      - "traefik.http.services.comp05_module-a.loadbalancer.server.port=80"
+      - "com.centurylinklabs.watchtower.enable=true"
+  comp05_module-b:
+    image: git.startechs.xyz/comp05/module-b:latest
+    container_name: comp05_module-b
+    restart: always
+    networks:
+      - gitea
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.comp05_module-b.rule=Host(`nmap-module-b.startechs.xyz`)"
+      - "traefik.http.routers.comp05_module-b.entrypoints=websecure"
+      - "traefik.http.routers.comp05_module-b.tls=true"
+      - "traefik.http.services.comp05_module-b.loadbalancer.server.port=80"
+      - "com.centurylinklabs.watchtower.enable=true"
+  comp05_module-c:
+    image: git.startechs.xyz/comp05/module-c:latest
+    container_name: comp05_module-c
+    restart: always
+    networks:
+      - gitea
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.comp05_module-c.rule=Host(`nmap-module-c.startechs.xyz`)"
+      - "traefik.http.routers.comp05_module-c.entrypoints=websecure"
+      - "traefik.http.routers.comp05_module-c.tls=true"
+      - "traefik.http.services.comp05_module-c.loadbalancer.server.port=80"
+      - "com.centurylinklabs.watchtower.enable=true"
+  comp05_module-d:
+    image: git.startechs.xyz/comp05/module-d:latest
+    container_name: comp05_module-d
+    restart: always
+    networks:
+      - gitea
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.comp05_module-d.rule=Host(`nmap-module-d.startechs.xyz`)"
+      - "traefik.http.routers.comp05_module-d.entrypoints=websecure"
+      - "traefik.http.routers.comp05_module-d.tls=true"
+      - "traefik.http.services.comp05_module-d.loadbalancer.server.port=80"
+      - "com.centurylinklabs.watchtower.enable=true"
+  comp05_module-e:
+    image: git.startechs.xyz/comp05/module-e:latest
+    container_name: comp05_module-e
+    restart: always
+    networks:
+      - gitea
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.comp05_module-e.rule=Host(`nmap-module-e.startechs.xyz`)"
+      - "traefik.http.routers.comp05_module-e.entrypoints=websecure"
+      - "traefik.http.routers.comp05_module-e.tls=true"
+      - "traefik.http.services.comp05_module-e.loadbalancer.server.port=80"
+      - "com.centurylinklabs.watchtower.enable=true"
+  comp05_module-f:
+    image: git.startechs.xyz/comp05/module-f:latest
+    container_name: comp05_module-f
+    restart: always
+    networks:
+      - gitea
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.comp05_module-f.rule=Host(`nmap-module-f.startechs.xyz`)"
+      - "traefik.http.routers.comp05_module-f.entrypoints=websecure"
+      - "traefik.http.routers.comp05_module-f.tls=true"
+      - "traefik.http.services.comp05_module-f.loadbalancer.server.port=80"
+      - "com.centurylinklabs.watchtower.enable=true"
+  comp06_module-a:
+    image: git.startechs.xyz/comp06/module-a:latest
+    container_name: comp06_module-a
+    restart: always
+    networks:
+      - gitea
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.comp06_module-a.rule=Host(`xeib-module-a.startechs.xyz`)"
+      - "traefik.http.routers.comp06_module-a.entrypoints=websecure"
+      - "traefik.http.routers.comp06_module-a.tls=true"
+      - "traefik.http.services.comp06_module-a.loadbalancer.server.port=80"
+      - "com.centurylinklabs.watchtower.enable=true"
+  comp06_module-b:
+    image: git.startechs.xyz/comp06/module-b:latest
+    container_name: comp06_module-b
+    restart: always
+    networks:
+      - gitea
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.comp06_module-b.rule=Host(`xeib-module-b.startechs.xyz`)"
+      - "traefik.http.routers.comp06_module-b.entrypoints=websecure"
+      - "traefik.http.routers.comp06_module-b.tls=true"
+      - "traefik.http.services.comp06_module-b.loadbalancer.server.port=80"
+      - "com.centurylinklabs.watchtower.enable=true"
+  comp06_module-c:
+    image: git.startechs.xyz/comp06/module-c:latest
+    container_name: comp06_module-c
+    restart: always
+    networks:
+      - gitea
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.comp06_module-c.rule=Host(`xeib-module-c.startechs.xyz`)"
+      - "traefik.http.routers.comp06_module-c.entrypoints=websecure"
+      - "traefik.http.routers.comp06_module-c.tls=true"
+      - "traefik.http.services.comp06_module-c.loadbalancer.server.port=80"
+      - "com.centurylinklabs.watchtower.enable=true"
+  comp06_module-d:
+    image: git.startechs.xyz/comp06/module-d:latest
+    container_name: comp06_module-d
+    restart: always
+    networks:
+      - gitea
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.comp06_module-d.rule=Host(`xeib-module-d.startechs.xyz`)"
+      - "traefik.http.routers.comp06_module-d.entrypoints=websecure"
+      - "traefik.http.routers.comp06_module-d.tls=true"
+      - "traefik.http.services.comp06_module-d.loadbalancer.server.port=80"
+      - "com.centurylinklabs.watchtower.enable=true"
+  comp06_module-e:
+    image: git.startechs.xyz/comp06/module-e:latest
+    container_name: comp06_module-e
+    restart: always
+    networks:
+      - gitea
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.comp06_module-e.rule=Host(`xeib-module-e.startechs.xyz`)"
+      - "traefik.http.routers.comp06_module-e.entrypoints=websecure"
+      - "traefik.http.routers.comp06_module-e.tls=true"
+      - "traefik.http.services.comp06_module-e.loadbalancer.server.port=80"
+      - "com.centurylinklabs.watchtower.enable=true"
+  comp06_module-f:
+    image: git.startechs.xyz/comp06/module-f:latest
+    container_name: comp06_module-f
+    restart: always
+    networks:
+      - gitea
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.comp06_module-f.rule=Host(`xeib-module-f.startechs.xyz`)"
+      - "traefik.http.routers.comp06_module-f.entrypoints=websecure"
+      - "traefik.http.routers.comp06_module-f.tls=true"
+      - "traefik.http.services.comp06_module-f.loadbalancer.server.port=80"
+      - "com.centurylinklabs.watchtower.enable=true"
+  comp07_module-a:
+    image: git.startechs.xyz/comp07/module-a:latest
+    container_name: comp07_module-a
+    restart: always
+    networks:
+      - gitea
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.comp07_module-a.rule=Host(`bsmy-module-a.startechs.xyz`)"
+      - "traefik.http.routers.comp07_module-a.entrypoints=websecure"
+      - "traefik.http.routers.comp07_module-a.tls=true"
+      - "traefik.http.services.comp07_module-a.loadbalancer.server.port=80"
+      - "com.centurylinklabs.watchtower.enable=true"
+  comp07_module-b:
+    image: git.startechs.xyz/comp07/module-b:latest
+    container_name: comp07_module-b
+    restart: always
+    networks:
+      - gitea
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.comp07_module-b.rule=Host(`bsmy-module-b.startechs.xyz`)"
+      - "traefik.http.routers.comp07_module-b.entrypoints=websecure"
+      - "traefik.http.routers.comp07_module-b.tls=true"
+      - "traefik.http.services.comp07_module-b.loadbalancer.server.port=80"
+      - "com.centurylinklabs.watchtower.enable=true"
+  comp07_module-c:
+    image: git.startechs.xyz/comp07/module-c:latest
+    container_name: comp07_module-c
+    restart: always
+    networks:
+      - gitea
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.comp07_module-c.rule=Host(`bsmy-module-c.startechs.xyz`)"
+      - "traefik.http.routers.comp07_module-c.entrypoints=websecure"
+      - "traefik.http.routers.comp07_module-c.tls=true"
+      - "traefik.http.services.comp07_module-c.loadbalancer.server.port=80"
+      - "com.centurylinklabs.watchtower.enable=true"
+  comp07_module-d:
+    image: git.startechs.xyz/comp07/module-d:latest
+    container_name: comp07_module-d
+    restart: always
+    networks:
+      - gitea
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.comp07_module-d.rule=Host(`bsmy-module-d.startechs.xyz`)"
+      - "traefik.http.routers.comp07_module-d.entrypoints=websecure"
+      - "traefik.http.routers.comp07_module-d.tls=true"
+      - "traefik.http.services.comp07_module-d.loadbalancer.server.port=80"
+      - "com.centurylinklabs.watchtower.enable=true"
+  comp07_module-e:
+    image: git.startechs.xyz/comp07/module-e:latest
+    container_name: comp07_module-e
+    restart: always
+    networks:
+      - gitea
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.comp07_module-e.rule=Host(`bsmy-module-e.startechs.xyz`)"
+      - "traefik.http.routers.comp07_module-e.entrypoints=websecure"
+      - "traefik.http.routers.comp07_module-e.tls=true"
+      - "traefik.http.services.comp07_module-e.loadbalancer.server.port=80"
+      - "com.centurylinklabs.watchtower.enable=true"
+  comp07_module-f:
+    image: git.startechs.xyz/comp07/module-f:latest
+    container_name: comp07_module-f
+    restart: always
+    networks:
+      - gitea
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.comp07_module-f.rule=Host(`bsmy-module-f.startechs.xyz`)"
+      - "traefik.http.routers.comp07_module-f.entrypoints=websecure"
+      - "traefik.http.routers.comp07_module-f.tls=true"
+      - "traefik.http.services.comp07_module-f.loadbalancer.server.port=80"
       - "com.centurylinklabs.watchtower.enable=true"
 
 networks:

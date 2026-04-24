@@ -32,6 +32,7 @@ services:
       - './letsencrypt:/letsencrypt'
       - './config/traefik/config.yaml:/etc/traefik/dynamic/traefik.yaml'
       - './config/traefik/certs:/etc/certs/'
+      - ./config/traefik/dynamic:/etc/traefik/dynamic
     labels:
       - "traefik.enable=true"
       - "traefik.http.routers.traefik.rule=Host(`${GITEA_HOSTNAME}`)"

@@ -1,0 +1,15 @@
+http:
+  routers:
+    api-comp03:
+      rule: "Host(`maof-api.startechs.xyz`)"
+      service: api-comp03
+      entryPoints:
+        - websecure
+      tls: {}
+
+  services:
+    api-comp03:
+      loadBalancer:
+        servers:
+          - url: "http://172.17.0.1:2003"
+        passHostHeader: true

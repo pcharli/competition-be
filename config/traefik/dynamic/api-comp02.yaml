@@ -1,0 +1,15 @@
+http:
+  routers:
+    api-comp02:
+      rule: "Host(`cbny-api.startechs.xyz`)"
+      service: api-comp02
+      entryPoints:
+        - websecure
+      tls: {}
+
+  services:
+    api-comp02:
+      loadBalancer:
+        servers:
+          - url: "http://172.17.0.1:2002"
+        passHostHeader: true

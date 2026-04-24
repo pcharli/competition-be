@@ -21,3 +21,5 @@ rm -rf laravel
 rm -rf vuejs
 rm -rf react
 rm -rf vanillajs
+rm -rf expressjs
+rm -rf nextjs

@@ -1,0 +1,15 @@
+http:
+  routers:
+    api-comp05:
+      rule: "Host(`nmap-api.startechs.xyz`)"
+      service: api-comp05
+      entryPoints:
+        - websecure
+      tls: {}
+
+  services:
+    api-comp05:
+      loadBalancer:
+        servers:
+          - url: "http://172.17.0.1:2005"
+        passHostHeader: true
